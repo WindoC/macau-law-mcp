@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup guide / 連接指南
+    url: https://macau-law-mcp.windo-c.com/docs/setup
+    about: Check connection requirements before reporting an issue.
+  - name: Private support or integration / 私下支援及整合諮詢
+    url: https://wordpress.windo.me/contact-us/
+    about: Account-specific, security or business enquiries. Do not post personal information publicly.
