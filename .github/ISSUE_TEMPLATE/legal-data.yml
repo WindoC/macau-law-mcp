@@ -1,0 +1,27 @@
+name: Legal data or citation issue / 法律資料或引用問題
+description: Report inaccurate, missing or outdated legal data.
+title: "[Legal data] "
+body:
+  - type: input
+    id: law
+    attributes:
+      label: Law and article identifier / 法例及條文編號
+    validations:
+      required: true
+  - type: textarea
+    id: query
+    attributes:
+      label: Query and observed result / 查詢及實際結果
+      description: Omit personal or confidential case information.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Expected correction / 預期修正
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL / 官方來源
