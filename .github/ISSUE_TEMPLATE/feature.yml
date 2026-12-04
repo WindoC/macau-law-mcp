@@ -1,0 +1,16 @@
+name: Feature or documentation suggestion / 功能或文件建議
+description: Suggest a focused improvement.
+title: "[Suggestion] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Use case or problem / 使用場景或問題
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Proposed improvement / 建議改善
+    validations:
+      required: true
