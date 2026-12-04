@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.WindoC/macau-law-mcp",
+  "title": "Macau Law MCP",
+  "description": "Search Macau legislation, retrieve legal articles and verify official sources with AI.",
+  "repository": {
+    "url": "https://github.com/WindoC/macau-law-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://macau-law-mcp.windo-c.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://macau-law-mcp.windo-c.com/mcp"
+    }
+  ]
+}
