@@ -7,12 +7,21 @@
     "url": "https://github.com/WindoC/macau-law-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://macau-law-mcp.windo-c.com/",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://macau-law-mcp.windo-c.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/WindoC/macau-law-kb/4dcf26b7bdb530c19b0014d14416e70ce54d10f9/public/law-logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
     }
   ]
 }
